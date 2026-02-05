@@ -1,0 +1,7 @@
+res://Main.tscn
+res://big_asteroideMovement.gd
+res://medium_asteroidMovement.gd
+res://small_asteroidMovement.gd
+res://MovimientoNave.gd
+res://Nave.tscn
+res://laser.gd

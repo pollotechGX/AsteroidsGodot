@@ -1,0 +1,15 @@
+[gd_scene load_steps=3 format=3 uid="uid://eo5rdtukn113"]
+
+[ext_resource type="Texture2D" uid="uid://csayee02l1fhm" path="res://assets/sprites/rock-small.png" id="1_5yf7l"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_ndwlm"]
+radius = 32.06244
+
+[node name="SmallAsteroid" type="Area2D"]
+
+[node name="SpriteSmallAsteroid" type="Sprite2D" parent="."]
+texture = ExtResource("1_5yf7l")
+
+[node name="HitboxAsteroid" type="CollisionShape2D" parent="."]
+position = Vector2(1, -3)
+shape = SubResource("CircleShape2D_ndwlm")

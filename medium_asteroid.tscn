@@ -1,0 +1,14 @@
+[gd_scene load_steps=3 format=3 uid="uid://trdflmom8xs"]
+
+[ext_resource type="Texture2D" uid="uid://dcknltulg6t8k" path="res://assets/sprites/rock-medium.png" id="1_3yhqx"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_jsh0f"]
+radius = 51.009804
+
+[node name="MediumAsteroid" type="Area2D"]
+
+[node name="SpriteAsteroid" type="Sprite2D" parent="."]
+texture = ExtResource("1_3yhqx")
+
+[node name="HitboxAsteroid" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_jsh0f")

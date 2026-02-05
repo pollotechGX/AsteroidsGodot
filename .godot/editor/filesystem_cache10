@@ -1,0 +1,14 @@
+63f7b34db8d8cdea90c76aacccf841ec
+::res://::1770221604
+icon.svg::CompressedTexture2D::7498996697278375484::1770221527::1770221535::1::::<><><>0<>0<>3ffa4519a021dedd366bd0230caac02b<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
+::res://assets/::1724076166
+::res://assets/fonts/::1724076166
+Zyzol.otf::FontFile::1894131646309023150::1646689736::1770221608::1::::<><><>0<>0<>50a8a661b15da859d401a483560c7916<>res://.godot/imported/Zyzol.otf-27af61897796080ed601635a4454ea5c.fontdata::
+::res://assets/sprites/::1724076167
+background.png::CompressedTexture2D::3953890800532375747::1720232343::1770221608::1::::<><><>0<>0<>83514e228ffc9eecf1ac325723343d95<>res://.godot/imported/background.png-dde469fb1f19281f3784b52d4bea96cd.ctex::
+laser.png::CompressedTexture2D::580597758932840564::1720232406::1770221608::1::::<><><>0<>0<>3b613c9ad9eb1533ebf93100e825884e<>res://.godot/imported/laser.png-40395e5276cc5ef049fe41b01c057e1b.ctex::
+powerupYellow_bolt.png::CompressedTexture2D::2894381510951583201::1390988460::1770221608::1::::<><><>0<>0<>b1c1e86a51d5e4f49459408bced90d4f<>res://.godot/imported/powerupYellow_bolt.png-aa1344a1bedd69a4eb63a0fd77e8f1c6.ctex::
+rock-big.png::CompressedTexture2D::7267180948146737301::1720232393::1770221608::1::::<><><>0<>0<>982d74227fe1ca579cb5ef69273bd7a8<>res://.godot/imported/rock-big.png-5cbccb8d71cb4b4812d28e6bfce1b1ae.ctex::
+rock-medium.png::CompressedTexture2D::7824519315860249377::1720232398::1770221608::1::::<><><>0<>0<>85230a7298e9c7f1c053e19d27f6d205<>res://.godot/imported/rock-medium.png-7b99294451e5e2eaf8969a02b9b470a1.ctex::
+rock-small.png::CompressedTexture2D::6208380994375502370::1720232402::1770221608::1::::<><><>0<>0<>5bc5be4f1520623dd1ff81ec4d6c5145<>res://.godot/imported/rock-small.png-2eb3ee99849e82909eb0d4652be2239b.ctex::
+ship.png::CompressedTexture2D::9066033691540133777::1720232411::1770221608::1::::<><><>0<>0<>9eb92b68f4337250ff8e6a5ec1ecb701<>res://.godot/imported/ship.png-56ce329a24be284c0bec16b15a37bb2b.ctex::

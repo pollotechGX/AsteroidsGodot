@@ -1,0 +1,54 @@
+[gd_scene load_steps=11 format=3 uid="uid://bjjttdgd88rhs"]
+
+[ext_resource type="Texture2D" uid="uid://bwlkaen556jnn" path="res://assets/sprites/background.png" id="1_glv2v"]
+[ext_resource type="PackedScene" path="res://big_asteroide.tscn" id="2_uu6xs"]
+[ext_resource type="PackedScene" uid="uid://unif2tuxa60e" path="res://Laser.tscn" id="2_wkp8b"]
+[ext_resource type="PackedScene" path="res://small_asteroid.tscn" id="3_3dxm6"]
+[ext_resource type="Script" uid="uid://dqsmtldmkwnci" path="res://laser.gd" id="3_20pc6"]
+[ext_resource type="Script" uid="uid://dqed5ed1okibv" path="res://small_asteroidMovement.gd" id="4_lgr22"]
+[ext_resource type="PackedScene" path="res://medium_asteroid.tscn" id="5_trn2v"]
+[ext_resource type="Script" uid="uid://g5mt7ua32e4y" path="res://medium_asteroidMovement.gd" id="6_03owx"]
+[ext_resource type="PackedScene" uid="uid://e13env7ipq2c" path="res://Nave.tscn" id="7_lgr22"]
+[ext_resource type="Script" uid="uid://dsxvjptkx3ed7" path="res://MovimientoNave.gd" id="8_trn2v"]
+
+[node name="Bg" type="Node2D"]
+
+[node name="Background" type="Sprite2D" parent="."]
+position = Vector2(577.49994, 324.49997)
+scale = Vector2(0.5826175, 0.5246564)
+texture = ExtResource("1_glv2v")
+
+[node name="BigAsteroid" parent="." instance=ExtResource("2_uu6xs")]
+position = Vector2(1922, 483)
+
+[node name="SmallAsteroid" parent="." instance=ExtResource("3_3dxm6")]
+position = Vector2(1389, 89)
+script = ExtResource("4_lgr22")
+
+[node name="MediumAsteroid" parent="." instance=ExtResource("5_trn2v")]
+position = Vector2(1614, 268)
+script = ExtResource("6_03owx")
+
+[node name="BigAsteroid2" parent="." instance=ExtResource("2_uu6xs")]
+position = Vector2(1385, 378)
+
+[node name="SmallAsteroid2" parent="." instance=ExtResource("3_3dxm6")]
+position = Vector2(1493, 561)
+script = ExtResource("6_03owx")
+
+[node name="MediumAsteroid2" parent="." instance=ExtResource("5_trn2v")]
+position = Vector2(1871, 90)
+script = ExtResource("4_lgr22")
+
+[node name="Nave" parent="." node_paths=PackedStringArray("laser") instance=ExtResource("7_lgr22")]
+position = Vector2(102.000015, 341)
+rotation = 1.5707964
+scale = Vector2(0.75, 0.75)
+script = ExtResource("8_trn2v")
+laser = NodePath("../Laser")
+
+[node name="Laser" parent="." instance=ExtResource("2_wkp8b")]
+position = Vector2(-34, 545)
+rotation = 1.5707964
+scale = Vector2(0.5, 0.5)
+script = ExtResource("3_20pc6")

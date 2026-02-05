@@ -1,0 +1,19 @@
+# Godot
+.import/
+.export/
+.export_presets.cfg
+*.translation
+
+# Mono / C#
+.mono/
+data_*/
+*.csproj
+*.sln
+
+# VS / Rider
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
